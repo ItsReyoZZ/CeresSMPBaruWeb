@@ -1,0 +1,6 @@
+{
+  "name": "Ceres SMP",
+  "description": "Website Minecraft Server Ceres SMP - Survival Economy, Semi RPG, Crossplay Java & Bedrock",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="/images/logo.png" />
+    <link rel="preload" as="image" href="/images/logo.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+    <title>CeresSMP</title>
+    
+    <!-- Open Graph / Facebook / Discord / WhatsApp -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ceres-smp.com" />
+    <meta property="og:title" content="CeresSMP - Minecraft Server Indonesia" />
+    <meta property="og:description" content="Server Minecraft Survival Indonesia terbaik dengan sistem ekonomi premium, semi-RPG, dan crossplay Java & Bedrock." />
+    <meta property="og:image" content="/images/logo.png" />
+
+    <!-- Twitter / X -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://ceres-smp.com" />
+    <meta property="twitter:title" content="CeresSMP - Minecraft Server Indonesia" />
+    <meta property="twitter:description" content="Server Minecraft Survival Indonesia terbaik dengan sistem ekonomi premium, semi-RPG, dan crossplay Java & Bedrock." />
+    <meta property="twitter:image" content="/images/logo.png" />
+  </head>
+  <body>
+    <!-- SVG filter to remove black background from JPG logo -->
+    <svg width="0" height="0" style="position: absolute; width: 0; height: 0; overflow: hidden;" aria-hidden="true">
+      <filter id="black-to-transparent" color-interpolation-filters="sRGB">
+        <feColorMatrix type="matrix" values="
+          1 0 0 0 0
+          0 1 0 0 0
+          0 0 1 0 0
+          3.5 3.5 3.5 0 -0.25
+        " />
+      </filter>
+    </svg>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
